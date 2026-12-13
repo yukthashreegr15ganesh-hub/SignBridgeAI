@@ -1,0 +1,36 @@
+# Python / ML / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Datasets (excluded from git)
+data/
+*.zip
+*.csv
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/coverage/
+
+# Firebase / IDE / OS
+.firebase/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
